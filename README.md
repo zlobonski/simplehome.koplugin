@@ -13,27 +13,25 @@ A monochrome home screen plugin for [KOReader](https://github.com/koreader/korea
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="screenshots/02-stats.png" alt="Expanded reading stats strip showing Today, Month, Reading, and Streak above the book shelf" width="320" /><br />
-      <sub><strong>Stats Strip</strong> — tap the stats icon to expand</sub>
+      <img src="screenshots/02-stats.png" alt="Stats Strip" width="320" /><br />
+      <sub><strong>Stats Strip</strong></sub>
     </td>
     <td align="center" width="50%">
-      <img src="screenshots/03-calendar.png" alt="Centered monthly reading calendar heatmap with selected day breakdown" width="320" /><br />
-      <sub><strong>Reading Calendar</strong> — tap the stats strip for daily logs</sub>
+      <img src="screenshots/03-calendar.png" alt="Reading Calendar" width="320" /><br />
+      <sub><strong>Reading Calendar</strong></sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="screenshots/04-settings.png" alt="Centered Settings modal with Progress Bar, Top Bar, Sort Books, Root Folders, Show Author, Genre Tags, and Open File Browser" width="320" /><br />
-      <sub><strong>Settings</strong> — customize cover progress, top bar, sort order, and folders</sub>
+      <img src="screenshots/04-settings.png" alt="Settings" width="320" /><br />
+      <sub><strong>Settings</strong></sub>
     </td>
     <td align="center" width="50%">
-      <img src="screenshots/05-book-menu.png" alt="Long-press book modal with cover thumbnail, Set Genre Tags, Edit Description, and Delete File actions" width="320" /><br />
-      <sub><strong>Book Menu</strong> — long-press any book to edit or delete</sub>
+      <img src="screenshots/05-book-menu.png" alt="Book Menu" width="320" /><br />
+      <sub><strong>Book Menu</strong></sub>
     </td>
   </tr>
 </table>
-
-*Captured on an Onyx Boox Poke 4 Lite (6" E-Ink, 758×1024).*
 
 ---
 
