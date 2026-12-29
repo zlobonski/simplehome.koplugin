@@ -37,12 +37,11 @@ A monochrome home screen plugin for [KOReader](https://github.com/koreader/korea
 
 ## Features
 
-- **Full-page reading layout.** Keeps your active book at the top with its cover, description, genres, and reading progress. Swipe up to scroll the hero away and browse your library full-screen.
-- **Automatic opening excerpts.** When an EPUB, text PDF, FB2, HTML, or plain-text book has no description, Simple Home extracts the opening paragraph of Chapter 1—skipping covers, copyright pages, tables of contents, and prefaces—and caches it locally. Books without extractable text tighten into a compact layout with no blank gap.
-- **Clean titles and genres.** Strips edition labels and subtitles on shelf cards, removes noise tags like `Read` or `General`, and trims `SUMMARY:` prefixes from descriptions.
-- **On-demand stats and calendar.** Expand the stats strip for `Today`, `Month`, `Reading`, and `Streak` (`Finished` appears automatically once you complete a book). Tap the strip to browse your monthly reading heatmap and per-day book log from KOReader's statistics database.
-- **Low memory at any library size.** Decodes covers only for the current page, then frees all image buffers the moment you open a book (~0.6–0.9 MB resident while reading, zero background timers).
-- **E-Ink and Android phone ready.** Detects folders containing real books (ignoring loose PNG and JPG images), hides the Wi-Fi icon when Wi-Fi is off, and adapts margins, type scale, and landscape columns to phone screens.
+- **Focused reading layout.** Keeps your current book at the top with its cover, summary, genres, and reading progress. Swipe up to scroll the hero away and browse your library full-screen.
+- **Automatic opening excerpts.** Pulls the opening paragraph of Chapter 1 when a book has no description—skipping covers, copyright pages, tables of contents, and prefaces—and caches it locally (EPUB, text PDF, FB2, HTML, TXT, and MD).
+- **Quiet stats and calendar.** Expand the stats strip for `Today`, `Month`, `Reading`, and `Streak` (`Finished` appears automatically once you complete a book), or tap it to view your monthly reading heatmap and daily book log.
+- **Clean library metadata.** Strips subtitle and edition clutter on shelf covers, removes noisy tags like `Read` or `General`, ignores loose PNG and JPG images, and auto-detects folders containing real books.
+- **Lightweight and cross-device.** Decodes covers one page at a time for large libraries, frees all image buffers when you open a book (~0.6–0.9 MB resident while reading), and adapts cleanly across E-Ink readers and Android phones.
 
 ---
 
@@ -60,12 +59,6 @@ A monochrome home screen plugin for [KOReader](https://github.com/koreader/korea
 
 3. Restart KOReader. Bundled **Inter** fonts install into `koreader/fonts/simplehome/` automatically on first launch.
 4. Set Simple Home as your start screen: open the File Browser top menu → **File browser (cabinet icon)** → **Start with** → **Simple Home**.
-
-### Navigation
-
-- **Return from a book:** Press **Back** inside any book to return to Simple Home.
-- **Open KOReader's File Browser:** Open **Settings → Open File Browser**, or long-press the Settings icon or clock.
-- **Edit or delete a book:** Long-press any cover to edit genres, edit its description, or delete the file with inline confirmation.
 
 ---
 
